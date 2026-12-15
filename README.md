@@ -16,7 +16,7 @@ Node types: Customer, Review, Product, Brand, SecondaryCategory, TertiaryCategor
 Relationships: WROTE, REVIEWS, MADE_BY, IN_CATEGORY, HAS_SUBCATEGORY.
 
 How to Run
-1. Download the dataset from the linked Hugging Face repository
+1. Download the dataset from the linked Hugging Face repository (https://huggingface.co/datasets/sheshina/skincare-review-dataset ) file too large to upload
 2. Install the required Python packages (pandas, matplotlib, neo4j)
 3. Create a Neo4j AuraDB instance (I added fillers for my own credentials)
 4. Enter your own Neo4j connection credentials in the notebook
